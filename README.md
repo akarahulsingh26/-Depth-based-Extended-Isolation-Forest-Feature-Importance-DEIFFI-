@@ -1,6 +1,5 @@
 # Enhancing Interpretable Anomaly Detection: Depth-based Extended Isolation Forest Feature Importance (DEIFFI)
 
-![overview](./images/overview.png)
 
 ### Citation
 If you use this code, please cite our paper as follows:
