@@ -1,5 +1,4 @@
-# Interpretable Anomaly Detection with DIFFI: Depth-based Isolation Forest Feature Importance
-Code for the paper "[Interpretable Anomaly Detection with DIFFI: Depth-based Isolation Forest Feature Importance](https://arxiv.org/abs/2007.11117)". 
+# Enhancing Interpretable Anomaly Detection: Depth-based Extended Isolation Forest Feature Importance (DEIFFI)
 
 ![overview](./images/overview.png)
 
@@ -7,10 +6,17 @@ Code for the paper "[Interpretable Anomaly Detection with DIFFI: Depth-based Iso
 If you use this code, please cite our paper as follows:
 
 ```
-@article{carletti2020interpretable,
-  title={Interpretable anomaly detection with diffi: Depth-based feature importance for the isolation forest},
-  author={Carletti, Mattia and Terzi, Matteo and Susto, Gian Antonio},
-  journal={arXiv preprint arXiv:2007.11117},
-  year={2020}
+@article{Singh2024DEIFFI,
+	title = {Enhancing Interpretable Anomaly Detection: Depth-based Extended Isolation Forest Feature Importance (DEIFFI)},
+	volume = {12},
+	url = {https://ijcseonline.org/index.php/j/article/view/6611},
+	abstract = {The research introduces DEIFFI to enhance interpretability of Extended Isolation Forest for anomaly detection, providing insights for root cause analysis while maintaining low computational cost and strong performance on real and synthetic datasets.},
+	number = {5},
+	journal = {International Journal of Computer Sciences and Engineering},
+	author = {{Rahul Singh} and {Deepti Gupta}},
+	month = may,
+	year = {2024},
+	keywords = {Anomaly Detection, Explainable AI, Isolation Forest, Machine Learning, Feature Importance},
+	pages = {59--67},
 }
 ```
