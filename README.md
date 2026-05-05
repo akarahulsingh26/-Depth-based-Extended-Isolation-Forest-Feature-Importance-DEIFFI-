@@ -1,29 +1,16 @@
-# DEIFFI: Interpretable Anomaly Detection using Extended Isolation Forest
+# Interpretable Anomaly Detection with DIFFI: Depth-based Isolation Forest Feature Importance
+Code for the paper "[Interpretable Anomaly Detection with DIFFI: Depth-based Isolation Forest Feature Importance](https://arxiv.org/abs/2007.11117)". 
 
-## 📌 Overview
-DEIFFI (Depth-based Extended Isolation Forest Feature Importance) is a novel approach designed to enhance the interpretability of the Extended Isolation Forest (EIF) algorithm for anomaly detection.
+![overview](./images/overview.png)
 
-Traditional anomaly detection models often act as black boxes. DEIFFI addresses this limitation by providing feature-level insights, enabling better understanding of why a data point is classified as anomalous.
+### Citation
+If you use this code, please cite our paper as follows:
 
----
-
-## 🚀 Key Features
-- 🔍 Enhances interpretability of Extended Isolation Forest (EIF)
-- 📊 Provides feature importance for anomaly predictions
-- ⚡ Low computational overhead (suitable for real-time applications)
-- 🧠 Supports unsupervised feature selection
-- 📈 Evaluated on real-world and synthetic datasets
-
----
-
-## 📊 Performance
-| Metric     | Real Dataset | Synthetic Dataset |
-|------------|-------------|------------------|
-| Accuracy   | 0.914       | 0.942            |
-| Precision  | 0.607       | 0.64             |
-| Recall     | 0.773       | 0.96             |
-| F1 Score   | 0.68        | 0.768            |
-
----
-
-## 📁 Project Structure
+```
+@article{carletti2020interpretable,
+  title={Interpretable anomaly detection with diffi: Depth-based feature importance for the isolation forest},
+  author={Carletti, Mattia and Terzi, Matteo and Susto, Gian Antonio},
+  journal={arXiv preprint arXiv:2007.11117},
+  year={2020}
+}
+```
